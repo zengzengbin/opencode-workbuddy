@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.env
+.env.*
+.npmrc
+.codebuddy/
+.workbuddy/
+workbuddy-runtime/

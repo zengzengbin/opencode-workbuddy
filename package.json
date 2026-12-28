@@ -1,0 +1,16 @@
+{
+  "name": "opencode-workbuddy",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "exports": { "./server": "./server.js" },
+  "scripts": {
+    "login": "node doctor.js --login",
+    "test": "node --test test/*.test.js",
+    "doctor": "node doctor.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": {
+    "@tencent-ai/codebuddy-code": "2.192.0"
+  }
+}
